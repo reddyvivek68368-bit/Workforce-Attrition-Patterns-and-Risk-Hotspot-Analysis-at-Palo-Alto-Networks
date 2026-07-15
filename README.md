@@ -1,0 +1,2 @@
+# Workforce-Attrition-Patterns-and-Risk-Hotspot-Analysis-at-Palo-Alto-Networks
+Workforce Attrition Patterns and Risk Hotspot Analysis at Palo Alto Networks is an HR analytics project that analyzes employee attrition using Python, Pandas, Plotly, and Streamlit. It identifies high-risk departments, job roles, and workforce trends through EDA, KPIs, and interactive dashboards to support data-driven retention strategies.
